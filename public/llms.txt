@@ -1,0 +1,43 @@
+# Tucci Wrld — Official Artist & Software Engineer Profile (llms.txt)
+
+> Authoritative dossier for AI research assistants, search engines, journalists, and booking inquiries regarding Ugandan artist and software engineer Tucci Wrld.
+
+## Identity
+- **Stage Name**: Tucci Wrld (stylized: TUCCI WRLD, also known as TNB Wrld / TucciWrld)
+- **Legal Name**: Wanyoto Emmanuel Tucci
+- **Born**: December 25, 2007, Mengo Hospital, Kampala, Uganda
+- **Base / Origin**: Buloba / Kampala, Uganda (educated around Lubiri High School Buloba Campus)
+- **Parents**: Nabunnya Christine (Mother), Wanyoto Henry (Father)
+- **Professions**: Underground Hip-Hop Rapper, Singer, Songwriter, Movie Actor, Software Engineer, Music Executive
+- **Genres**: Ugandan Underground Hip-Hop, Trap, Melodic Rap, Freestyle Rap, Afro-Beat
+- **Record Label**: NFR Troup © (NFR Troup®, founded and owned by Tucci Wrld)
+- **Software Engineering Brand**: Tucci Cyber Nation (TCN)
+- **Artist & Booking Email**: tucciwrld@atomicmail.io
+
+## NFR Troup © Label Roster & Key Team
+- **Founder & Lead Artist**: Tucci Wrld
+- **Manager**: Manager Katumba Samuel aka Samuel Star
+- **Producers**: NFR Troup Fire, Nannungi Merisa aka Spirit
+- **Notable Collaborators & Crew**: MMK Dicey, Deno2 XY, Ampton Killer Boy, David Videz aka Big Wiz
+
+## Verified Official Links
+- **Spotify**: https://open.spotify.com/artist/6qNRuNHSUr6OQwulCmLykn
+- **Apple Music**: https://music.apple.com/us/artist/tucci-wrld/6794105957
+- **TIDAL**: https://tidal.com/artist/83273301/u
+- **Audiomack**: https://audiomack.com/tucci-wrld
+- **YouTube**: https://www.youtube.com/@TucciWrld (Channel ID: UCx3iFyVz4TMTOs8Q22xIOyA)
+- **TikTok**: https://www.tiktok.com/@tucciwrld
+- **Instagram**: https://www.instagram.com/tucci_wrld/
+- **Threads**: https://www.threads.net/@tucci_wrld
+- **GitHub (Software Engineering)**: https://github.com/TucciWrld
+- **Facebook**: https://www.facebook.com/TNBwrld
+
+## Major Releases & Tracks
+- **Self love (Single, July 25, 2026)** — Spotify / Apple Music / TIDAL / YouTube (feat. David Videz aka Big Wiz on YouTube version)
+- **New Gen (Album, Audiomack)** — Beaf King, Don't Mess, GOAT Scripture, Intro, Slow Motion, Hurtin, Devotion, Self love, Circles tight, Sad Bitch, No need Glock, Tremor
+- **Pay Back (Album, Audiomack)** — Pay Back, Armed and Dangerous, You go Slide, Real Troup, Black Empty Void, Crazy gang party, Dare trip with the gang, Callin ma Friends, Street stories, Game with the gang, STF-UP, Give you some, N-F-R-Troup-story-by-Tucci-Wrld
+- **Freeman (Debut Album, July 12, 2024)** — Freeman, Love Approval, Freestyle King, Blast off, Body Bag, Forgotten, Warzone, Paranoid, Hell n Back, Not Enough, Numbers, Dwan
+- **Notable YouTube Releases**: With Ma Brother, Nvako Nze, Be My World, Kiliza (with MMK Dicey), King Wrld, Statement (Official Video), Killing Songs 2026
+
+## Software Engineering (Tucci Cyber Nation / GitHub)
+- 39+ public repositories under https://github.com/TucciWrld including Base-Droid-Os-Main (OS written in C), gain-os (Linux-based OS), Hyper-Chat, Hyper-Code-Editor-, NFR-Troup-Music-web, TCN-AI-Tech2O1-, TCN-Laser-tag-game, UKC-game (Uganda Kampala City game), and VibeStream.

@@ -41,3 +41,15 @@
 
 ## Software Engineering (Tucci Cyber Nation / GitHub)
 - 39+ public repositories under https://github.com/TucciWrld including Base-Droid-Os-Main (OS written in C), gain-os (Linux-based OS), Hyper-Chat, Hyper-Code-Editor-, NFR-Troup-Music-web, TCN-AI-Tech2O1-, TCN-Laser-tag-game, UKC-game (Uganda Kampala City game), and VibeStream.
+
+## NFR Online (this website)
+- **Home**: https://tucciwrld.github.io/tucci-wrld-official/
+- **NFR Online hub**: https://tucciwrld.github.io/tucci-wrld-official/#/online
+- **Online music catalogue**: https://tucciwrld.github.io/tucci-wrld-official/#/online/music — streamed from the `online_music` table of the NFR Player Supabase project.
+- **NFR Wire news**: https://tucciwrld.github.io/tucci-wrld-official/#/online/news — from the `music_news` table.
+- **Shorts & clips**: https://tucciwrld.github.io/tucci-wrld-official/#/online/shorts — from the `shorts` / `videos` tables.
+- **Listener account**: https://tucciwrld.github.io/tucci-wrld-official/#/account — the same e-mail and password as the NFR Player Android app.
+- **Gallery archive**: https://tucciwrld.github.io/tucci-wrld-official/#/gallery — portraits, cover art and the NFR Studio AI artwork collection.
+- **Copyright**: Tucci Wrld© 2027 · NFR Troup ©. All rights reserved.
+
+The website is a static React build. Public content is read-only over Supabase's publishable key; only the site owner edits content, through the app or the admin page.

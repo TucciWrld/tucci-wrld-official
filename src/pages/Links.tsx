@@ -26,7 +26,7 @@ export default function Links() {
       />
 
       <section className="mx-auto max-w-4xl px-5 py-12 sm:px-8 sm:py-16">
-        <div className="glass-panel mb-10 flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">
+        <div className="glass glass-strong mb-10 flex flex-col items-center gap-4 rounded-3xl p-6 text-center sm:flex-row sm:text-left">
           <img
             src={profile.heroImage}
             alt="Tucci Wrld"

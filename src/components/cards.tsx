@@ -15,7 +15,7 @@ import { cn, PlatformMark, Tag } from './ui';
 
 export function AlbumCard({ album }: { album: AlbumItem }) {
   return (
-    <article className="glass-panel glass-panel-hover group overflow-hidden rounded-3xl">
+    <article className="glass glass-strong group overflow-hidden rounded-3xl">
       <div className="relative aspect-square overflow-hidden bg-black">
         <img
           src={album.coverUrl}
@@ -105,7 +105,7 @@ export function VideoCard({ video }: { video: VideoItem }) {
       href={video.url}
       target="_blank"
       rel="noreferrer noopener"
-      className="glass-panel glass-panel-hover group block overflow-hidden rounded-2xl"
+      className="glass glass-strong group block overflow-hidden rounded-2xl"
     >
       <div className="relative aspect-video overflow-hidden bg-black">
         <img
@@ -173,7 +173,7 @@ export function SocialCard({ social }: { social: SocialLinkItem }) {
       href={social.url}
       target={social.url.startsWith('mailto:') ? undefined : '_blank'}
       rel="noreferrer noopener"
-      className="glass-panel glass-panel-hover group flex items-center gap-4 rounded-2xl px-4 py-4"
+      className="glass glass-strong group flex items-center gap-4 rounded-2xl px-4 py-4"
     >
       <span
         className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border"
@@ -226,7 +226,7 @@ export function TechCard({ project }: { project: TechProjectItem }) {
       href={project.repoUrl}
       target="_blank"
       rel="noreferrer noopener"
-      className="glass-panel glass-panel-hover group flex flex-col rounded-2xl p-5"
+      className="glass glass-strong group flex flex-col rounded-2xl p-5"
     >
       <div className="flex items-start justify-between gap-3">
         <span className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-sky-300/90">
@@ -245,7 +245,7 @@ export function TechCard({ project }: { project: TechProjectItem }) {
 
 export function UpdateCard({ update }: { update: LatestUpdateItem }) {
   return (
-    <article className="glass-panel glass-panel-hover flex gap-4 rounded-2xl p-4">
+    <article className="glass glass-strong flex gap-4 rounded-2xl p-4">
       {update.imageUrl ? (
         <img
           src={update.imageUrl}
@@ -280,7 +280,7 @@ export function UpdateCard({ update }: { update: LatestUpdateItem }) {
 
 export function TeamCard({ member }: { member: TeamMemberItem }) {
   return (
-    <article className="glass-panel glass-panel-hover overflow-hidden rounded-2xl">
+    <article className="glass glass-strong overflow-hidden rounded-2xl">
       <div className="flex items-center gap-4 p-5">
         <img
           src={member.avatarUrl}
@@ -317,7 +317,7 @@ export function TeamCard({ member }: { member: TeamMemberItem }) {
 
 export function ActingCard({ project }: { project: ActingProject }) {
   return (
-    <article className="glass-panel glass-panel-hover overflow-hidden rounded-3xl">
+    <article className="glass glass-strong overflow-hidden rounded-3xl">
       <div className="relative aspect-[16/10] overflow-hidden bg-black">
         <img
           src={project.posterUrl}

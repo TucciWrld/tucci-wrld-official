@@ -34,22 +34,22 @@ export default function Bio() {
             <p className="mt-6 text-white/70 text-lg leading-relaxed max-w-2xl">{p.shortBio}</p>
 
             <div className="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-3 max-w-2xl">
-              <div className="glass-panel rounded-xl p-4">
+              <div className="glass glass-strong rounded-xl p-4">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase mb-1">Born</p>
                 <p className="text-sm text-white/85 flex items-center gap-2"><Calendar size={14} className="text-amber-400" /> December 25, 2007</p>
                 <p className="text-xs text-white/50 mt-1">{p.birthPlace}</p>
               </div>
-              <div className="glass-panel rounded-xl p-4">
+              <div className="glass glass-strong rounded-xl p-4">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase mb-1">Based In</p>
                 <p className="text-sm text-white/85 flex items-center gap-2"><MapPin size={14} className="text-cyan-400" /> {p.location}</p>
                 <p className="text-xs text-white/50 mt-1">Uganda</p>
               </div>
-              <div className="glass-panel rounded-xl p-4">
+              <div className="glass glass-strong rounded-xl p-4">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase mb-1">Parents</p>
                 <p className="text-sm text-white/85">Mother: <span className="text-white/70">{p.parents.mother}</span></p>
                 <p className="text-sm text-white/85">Father: <span className="text-white/70">{p.parents.father}</span></p>
               </div>
-              <div className="glass-panel rounded-xl p-4">
+              <div className="glass glass-strong rounded-xl p-4">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase mb-1">Contact</p>
                 <a href={`mailto:${p.email}`} className="text-sm text-amber-300 hover:text-amber-200 flex items-center gap-2 break-all"><Mail size={14} /> {p.email}</a>
                 <p className="text-xs text-white/50 mt-1">Bookings & business</p>
@@ -71,7 +71,7 @@ export default function Bio() {
 
       {/* Quote */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 mt-14">
-        <div data-reveal className="glass-panel rounded-3xl p-8 sm:p-12 relative overflow-hidden">
+        <div data-reveal className="glass glass-strong rounded-3xl p-8 sm:p-12 relative overflow-hidden">
           <div className="absolute -top-6 -right-4 text-amber-400/10">
             <Quote size={180} />
           </div>
@@ -100,7 +100,7 @@ export default function Bio() {
             </div>
           </div>
           <div className="lg:col-span-5">
-            <div className="glass-panel rounded-2xl p-6" data-reveal>
+            <div className="glass glass-strong rounded-2xl p-6" data-reveal>
               <p className="font-mono-tech text-[10px] tracking-[0.3em] text-cyan-300/80 uppercase mb-5">What he does</p>
               <div className="space-y-3">
                 {p.roles.map((role) => (
@@ -137,7 +137,7 @@ export default function Bio() {
                 <span className="absolute left-0 top-1 inline-flex h-10 w-10 sm:h-12 sm:w-12 items-center justify-center rounded-full border border-amber-400/40 bg-[#0d0e14] font-mono-tech text-[10px] sm:text-[11px] font-bold text-amber-300">
                   {item.year.slice(-2)}
                 </span>
-                <div className="glass-panel rounded-2xl p-5">
+                <div className="glass glass-strong rounded-2xl p-5">
                   <div className="flex flex-wrap items-center gap-2 mb-1">
                     <span className="font-mono-tech text-xs text-amber-300 tracking-[0.15em]">{item.year}</span>
                     <span className="text-white/20">•</span>

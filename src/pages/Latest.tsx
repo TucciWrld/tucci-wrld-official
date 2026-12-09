@@ -44,7 +44,7 @@ export default function Latest() {
                   href="https://www.threads.net/@tucci_wrld"
                   target="_blank"
                   rel="noreferrer noopener"
-                  className="glass-panel glass-panel-hover block rounded-2xl p-5"
+                  className="glass glass-strong block rounded-2xl p-5"
                 >
                   <span className="font-mono-tech text-[10px] uppercase tracking-[0.18em] text-amber-300/90">
                     {post.date}

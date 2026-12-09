@@ -2,7 +2,8 @@ import { Routes, Route, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import { NavBar } from './components/NavBar';
 import { Footer } from './components/Footer';
-import { BackgroundFX } from './components/BackgroundFX';
+import { LiquidBackground } from './components/LiquidBackground';
+import { PlayerDock, VideoModal } from './components/PlayerDock';
 import Home from './pages/Home';
 import Music from './pages/Music';
 import Videos from './pages/Videos';
@@ -13,6 +14,11 @@ import Acting from './pages/Acting';
 import Tech from './pages/Tech';
 import Connect from './pages/Connect';
 import Admin from './pages/Admin';
+import OnlineHub from './online/OnlineHub';
+import OnlineMusic from './online/OnlineMusic';
+import OnlineNews from './online/OnlineNews';
+import Shorts from './online/Shorts';
+import Account from './online/Account';
 
 function ScrollToTop() {
   const { pathname } = useLocation();
@@ -25,7 +31,7 @@ function ScrollToTop() {
 export default function App() {
   return (
     <div className="relative min-h-screen text-[#f8f5ef]">
-      <BackgroundFX />
+      <LiquidBackground />
       <ScrollToTop />
       <NavBar />
       <main className="relative">
@@ -39,11 +45,18 @@ export default function App() {
           <Route path="/acting" element={<Acting />} />
           <Route path="/tech" element={<Tech />} />
           <Route path="/connect" element={<Connect />} />
+          <Route path="/online" element={<OnlineHub />} />
+          <Route path="/online/music" element={<OnlineMusic />} />
+          <Route path="/online/news" element={<OnlineNews />} />
+          <Route path="/online/shorts" element={<Shorts />} />
+          <Route path="/account" element={<Account />} />
           <Route path="/admin" element={<Admin />} />
           <Route path="*" element={<Home />} />
         </Routes>
       </main>
       <Footer />
+      <PlayerDock />
+      <VideoModal />
     </div>
   );
 }

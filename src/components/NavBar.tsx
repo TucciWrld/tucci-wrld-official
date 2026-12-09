@@ -6,13 +6,14 @@ import { useContent } from '../context/ContentContext';
 const navItems = [
   { to: '/', label: 'Home' },
   { to: '/music', label: 'Music' },
+  { to: '/online', label: 'Online' },
   { to: '/videos', label: 'Videos' },
   { to: '/gallery', label: 'Gallery' },
   { to: '/bio', label: 'Bio' },
   { to: '/label', label: 'NFR Troup' },
   { to: '/acting', label: 'Acting' },
   { to: '/tech', label: 'Tech' },
-  { to: '/connect', label: 'Connect' },
+  { to: '/account', label: 'Account' },
 ];
 
 export function NavBar() {
@@ -59,7 +60,7 @@ export function NavBar() {
               to={item.to}
               end={item.to === '/'}
               className={({ isActive }) =>
-                `px-3 py-2 text-[12px] font-semibold tracking-[0.14em] uppercase transition-colors relative ${
+                `px-2.5 py-2 text-[11px] font-semibold tracking-[0.12em] uppercase transition-colors relative ${
                   isActive ? 'text-amber-300' : 'text-white/70 hover:text-white'
                 }`
               }

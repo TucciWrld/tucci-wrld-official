@@ -47,7 +47,7 @@ export default function Videos() {
         {featured && (
           <div className="mt-10 grid lg:grid-cols-12 gap-6" data-reveal>
             <div className="lg:col-span-8">
-              <div className="glass-panel rounded-2xl overflow-hidden">
+              <div className="glass glass-strong rounded-2xl overflow-hidden">
                 <div className="relative aspect-video bg-black">
                   {featured.platform === 'youtube' && featured.youtubeId ? (
                     <iframe
@@ -82,7 +82,7 @@ export default function Videos() {
               </div>
             </div>
             <div className="lg:col-span-4">
-              <div className="glass-panel rounded-2xl p-4 sm:p-5 h-full">
+              <div className="glass glass-strong rounded-2xl p-4 sm:p-5 h-full">
                 <p className="font-mono-tech text-[10px] tracking-[0.3em] text-white/45 uppercase mb-4 flex items-center gap-2"><Clapperboard size={14} className="text-amber-400" /> More videos</p>
                 <div className="space-y-2 max-h-[520px] overflow-auto pr-1">
                   {content.videos.slice(0, 8).map((v) => (
@@ -126,7 +126,7 @@ export default function Videos() {
               target="_blank"
               rel="noreferrer"
               data-reveal
-              className="group glass-panel glass-panel-hover rounded-2xl overflow-hidden"
+              className="group glass glass-strong rounded-2xl overflow-hidden"
               style={{ transitionDelay: `${i * 40}ms` }}
             >
               <div className="relative aspect-video overflow-hidden">

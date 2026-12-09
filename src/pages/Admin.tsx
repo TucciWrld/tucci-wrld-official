@@ -111,7 +111,7 @@ export default function Admin() {
 
         <div className="mt-8 grid gap-4 sm:grid-cols-3 lg:grid-cols-6">
           {stats.map((s) => (
-            <div key={s.label} className="glass-panel rounded-xl p-4">
+            <div key={s.label} className="glass glass-strong rounded-xl p-4">
               <p className="font-display text-2xl font-800 text-white">{s.value}</p>
               <p className="text-xs text-white/50 mt-1">{s.label}</p>
             </div>
@@ -120,7 +120,7 @@ export default function Admin() {
 
         <div className="mt-8 grid lg:grid-cols-12 gap-6">
           <div className="lg:col-span-8">
-            <div className="glass-panel rounded-2xl overflow-hidden">
+            <div className="glass glass-strong rounded-2xl overflow-hidden">
               <div className="flex flex-wrap items-center justify-between gap-3 px-4 sm:px-5 py-4 border-b border-white/10">
                 <div>
                   <p className="font-semibold text-white">Site Content (JSON)</p>
@@ -169,7 +169,7 @@ export default function Admin() {
           </div>
 
           <div className="lg:col-span-4 space-y-5">
-            <div className="glass-panel rounded-2xl p-5">
+            <div className="glass glass-strong rounded-2xl p-5">
               <p className="font-mono-tech text-[10px] tracking-[0.3em] text-amber-300/80 uppercase mb-3">Quick Add</p>
               <p className="text-sm text-white/60 mb-4">Add a template item, then edit it in the JSON and save.</p>
               <div className="grid grid-cols-1 gap-2">
@@ -188,7 +188,7 @@ export default function Admin() {
               </div>
             </div>
 
-            <div className="glass-panel rounded-2xl p-5">
+            <div className="glass glass-strong rounded-2xl p-5">
               <p className="font-mono-tech text-[10px] tracking-[0.3em] text-cyan-300/80 uppercase mb-3">How to make edits permanent</p>
               <ol className="space-y-3 text-sm text-white/65 leading-relaxed list-decimal pl-5">
                 <li>Edit content here and click <span className="text-white">Save Changes</span> to preview.</li>
@@ -202,7 +202,7 @@ export default function Admin() {
               </div>
             </div>
 
-            <div className="glass-panel rounded-2xl p-5">
+            <div className="glass glass-strong rounded-2xl p-5">
               <p className="font-mono-tech text-[10px] tracking-[0.3em] text-cyan-300/80 uppercase mb-3">Quick tips</p>
               <ul className="space-y-2 text-sm text-white/65">
                 <li>• Change WhatsApp link in <span className="text-white/85">socials</span> (id: wa).</li>

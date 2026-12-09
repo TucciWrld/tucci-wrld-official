@@ -3,13 +3,16 @@ import { Mail, MapPin, ArrowUpRight } from 'lucide-react';
 import { useContent } from '../context/ContentContext';
 
 const quickLinks = [
+  { to: '/online', label: 'NFR Online' },
+  { to: '/online/music', label: 'Online Music' },
+  { to: '/online/news', label: 'NFR Wire' },
+  { to: '/online/shorts', label: 'Shorts' },
+  { to: '/account', label: 'Account' },
   { to: '/music', label: 'Music' },
   { to: '/videos', label: 'Videos' },
   { to: '/gallery', label: 'Gallery' },
   { to: '/bio', label: 'Biography' },
   { to: '/label', label: 'NFR Troup ©' },
-  { to: '/acting', label: 'Acting' },
-  { to: '/tech', label: 'Tech / TCN' },
   { to: '/connect', label: 'Connect' },
   { to: '/admin', label: 'Admin / Edit' },
 ];
@@ -76,7 +79,7 @@ export function Footer() {
                 </a>
               ))}
             </div>
-            <div className="mt-6 glass-panel rounded-2xl p-4">
+            <div className="mt-6 glass glass-strong rounded-2xl p-4">
               <p className="font-mono-tech text-[10px] tracking-[0.25em] text-cyan-300/80 uppercase">Bookings & Management</p>
               <p className="mt-2 text-sm text-white/80">
                 <span className="text-white font-semibold">{p.manager.name}</span>{' '}
@@ -92,10 +95,10 @@ export function Footer() {
 
         <div className="mt-10 pt-6 border-t border-white/10 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
           <p className="text-xs text-white/40">
-            © {new Date().getFullYear()} {p.artistName} / {p.legalName}. {p.labelName}. All rights reserved.
+            © 2027 {p.artistName} / {p.legalName}. {p.labelName}. All rights reserved.
           </p>
           <p className="font-mono-tech text-[10px] tracking-[0.2em] text-white/30 uppercase">
-            Built for the Wrld • Buloba, Kampala, Uganda
+            Tucci Wrld© 2027 • Buloba, Kampala, Uganda
           </p>
         </div>
       </div>

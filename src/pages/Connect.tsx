@@ -64,7 +64,7 @@ export default function Connect() {
 
         {/* Direct contact */}
         <div className="mt-10 grid gap-5 lg:grid-cols-3">
-          <div data-reveal className="glass-panel rounded-2xl p-6 lg:col-span-2">
+          <div data-reveal className="glass glass-strong rounded-2xl p-6 lg:col-span-2">
             <p className="font-mono-tech text-[10px] tracking-[0.3em] text-amber-300/80 uppercase mb-4">Bookings & Management</p>
             <h2 className="font-display text-2xl sm:text-3xl font-800 text-white">Let's work.</h2>
             <p className="mt-2 text-white/60 leading-relaxed max-w-2xl">
@@ -92,7 +92,7 @@ export default function Connect() {
             </div>
           </div>
 
-          <div data-reveal className="glass-panel rounded-2xl p-6">
+          <div data-reveal className="glass glass-strong rounded-2xl p-6">
             <p className="font-mono-tech text-[10px] tracking-[0.3em] text-cyan-300/80 uppercase mb-4">Quick Info</p>
             <div className="space-y-4 text-sm">
               <div className="flex items-start gap-3">
@@ -145,7 +145,7 @@ export default function Connect() {
                   target="_blank"
                   rel="noreferrer"
                   data-reveal
-                  className="group glass-panel glass-panel-hover rounded-2xl p-5 flex flex-col"
+                  className="group glass glass-strong rounded-2xl p-5 flex flex-col"
                   style={{ transitionDelay: `${i * 50}ms` }}
                 >
                   <div className="flex items-start justify-between gap-3">

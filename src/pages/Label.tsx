@@ -23,22 +23,22 @@ export default function Label() {
               Built on loyalty, raw talent and real work — from Buloba, Kampala to the world.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <div className="glass-panel rounded-xl px-4 py-3">
+              <div className="glass glass-strong rounded-xl px-4 py-3">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase">Founded by</p>
                 <p className="text-sm font-semibold text-white mt-1">{p.artistName}</p>
               </div>
-              <div className="glass-panel rounded-xl px-4 py-3">
+              <div className="glass glass-strong rounded-xl px-4 py-3">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase">Manager</p>
                 <p className="text-sm font-semibold text-white mt-1">{p.manager.name} <span className="text-amber-300">aka {p.manager.aka}</span></p>
               </div>
-              <div className="glass-panel rounded-xl px-4 py-3">
+              <div className="glass glass-strong rounded-xl px-4 py-3">
                 <p className="font-mono-tech text-[9px] tracking-[0.25em] text-white/40 uppercase">Contact</p>
                 <a href={`mailto:${p.email}`} className="text-sm font-semibold text-amber-300 mt-1 inline-block hover:text-amber-200">{p.email}</a>
               </div>
             </div>
           </div>
           <div className="lg:col-span-5" data-reveal>
-            <div className="glass-panel rounded-3xl p-6 sm:p-8 relative overflow-hidden">
+            <div className="glass glass-strong rounded-3xl p-6 sm:p-8 relative overflow-hidden">
               <div className="absolute -right-10 -top-10 h-40 w-40 rounded-full bg-amber-400/10 blur-3xl" />
               <Crown className="text-amber-400 mb-4" size={28} />
               <h2 className="font-display text-2xl font-800 text-white">The NFR Troup © Mission</h2>
@@ -69,7 +69,7 @@ export default function Label() {
 
         <div className="grid gap-6 md:grid-cols-2">
           {content.labelRoster.map((m, i) => (
-            <div key={m.id} data-reveal className="glass-panel glass-panel-hover rounded-3xl p-6 sm:p-7" style={{ transitionDelay: `${i * 80}ms` }}>
+            <div key={m.id} data-reveal className="glass glass-strong rounded-3xl p-6 sm:p-7" style={{ transitionDelay: `${i * 80}ms` }}>
               <div className="flex items-start gap-5">
                 <img src={m.avatarUrl || p.secondaryPortrait} alt={m.name} className="h-20 w-20 sm:h-24 sm:w-24 rounded-2xl object-cover border border-white/10 flex-shrink-0" />
                 <div className="min-w-0 flex-1">

@@ -174,7 +174,7 @@ export function Marquee({
 
 export function Stat({ value, label, subtext }: { value: string; label: string; subtext: string }) {
   return (
-    <div className="glass-panel rounded-2xl px-4 py-4">
+    <div className="glass glass-strong rounded-2xl px-4 py-4">
       <p className="font-display text-2xl font-extrabold text-[#f8f5ef] sm:text-3xl">{value}</p>
       <p className="mt-1 font-mono-tech text-[10px] uppercase tracking-[0.2em] text-amber-400/80">{label}</p>
       <p className="mt-1 text-xs text-[#a1a1b2]">{subtext}</p>

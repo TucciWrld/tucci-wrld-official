@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>./</loc><priority>1.0</priority></url>
-  <url><loc>./#/music</loc><priority>0.9</priority></url>
-  <url><loc>./#/videos</loc><priority>0.9</priority></url>
-  <url><loc>./#/bio</loc><priority>0.9</priority></url>
-  <url><loc>./#/acting</loc><priority>0.8</priority></url>
-  <url><loc>./#/gallery</loc><priority>0.8</priority></url>
-  <url><loc>./#/nfr-troup</loc><priority>0.9</priority></url>
-  <url><loc>./#/tech</loc><priority>0.8</priority></url>
-  <url><loc>./#/latest</loc><priority>0.8</priority></url>
-  <url><loc>./#/links</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/</loc><priority>1.0</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/online</loc><priority>0.95</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/online/music</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/online/news</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/online/shorts</loc><priority>0.85</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/music</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/videos</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/bio</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/label</loc><priority>0.9</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/gallery</loc><priority>0.85</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/acting</loc><priority>0.8</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/tech</loc><priority>0.8</priority></url>
+  <url><loc>https://tucciwrld.github.io/tucci-wrld-official/#/connect</loc><priority>0.85</priority></url>
 </urlset>

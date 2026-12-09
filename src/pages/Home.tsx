@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
-import { ArrowRight, Play, ExternalLink, Music2, Film, Code2, Mic2, MapPin, Sparkles } from 'lucide-react';
+import { ArrowRight, Play, ExternalLink, Music2, Film, Code2, Mic2, MapPin, Sparkles, Disc3, Newspaper, Clapperboard, UserRound } from 'lucide-react';
 import { useContent } from '../context/ContentContext';
 import { useReveal } from '../hooks/useReveal';
 import { AnimatedText } from '../components/AnimatedText';
+import { Vinyl3D } from '../components/Scene3D';
+import { useOnlineMusic, useOnlineNews, useOnlineShorts } from '../online/useNfrFeed';
 
 function SectionHeading({ eyebrow, title, sub, align = 'left' }: { eyebrow: string; title: string; sub?: string; align?: 'left' | 'center' }) {
   return (
@@ -28,6 +30,9 @@ export default function Home() {
   const featuredRelease = content.albums[0];
   const latestVideos = content.videos.slice(0, 4);
   const topTracks = content.tracks.slice(0, 5);
+  const onlineMusic = useOnlineMusic();
+  const onlineNews = useOnlineNews();
+  const onlineShorts = useOnlineShorts();
   const streamingLinks = content.socials.filter((s) => s.category === 'streaming');
   const socialLinks = content.socials.filter((s) => s.category === 'social');
 
@@ -103,7 +108,7 @@ export default function Home() {
             </div>
 
             <div className="lg:col-span-4" data-reveal>
-              <div className="glass-panel rounded-3xl p-5 sm:p-6 max-w-md ml-auto">
+              <div className="glass glass-strong rounded-3xl p-5 sm:p-6 max-w-md ml-auto">
                 <div className="flex items-center justify-between gap-4 mb-4">
                   <p className="font-mono-tech text-[10px] tracking-[0.3em] text-amber-300/90 uppercase">Latest Release</p>
                   <span className="inline-flex items-center gap-2 rounded-full bg-red-500/15 border border-red-400/30 px-2.5 py-1 text-[9px] font-bold tracking-[0.15em] text-red-200 uppercase">
@@ -166,12 +171,52 @@ export default function Home() {
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-14 sm:py-16">
         <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
           {p.stats.map((s, i) => (
-            <div key={i} data-reveal className="glass-panel glass-panel-hover rounded-2xl p-5 sm:p-6" style={{ transitionDelay: `${i * 80}ms` }}>
+            <div key={i} data-reveal className="glass glass-strong rounded-2xl p-5 sm:p-6" style={{ transitionDelay: `${i * 80}ms` }}>
               <p className="font-display text-3xl sm:text-4xl font-800 text-white">{s.value}</p>
               <p className="mt-1 text-sm font-semibold text-amber-300/90">{s.label}</p>
               <p className="mt-2 text-xs text-white/45 leading-relaxed">{s.subtext}</p>
             </div>
           ))}
+        </div>
+      </section>
+
+
+      {/* NFR ONLINE */}
+      <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
+        <div className="glass glass-strong liquid-border rounded-3xl p-7 sm:p-10 relative overflow-hidden">
+          <div className="absolute -right-10 -top-16 h-64 w-64 rounded-full bg-cyan-400/10 blur-3xl" />
+          <div className="grid lg:grid-cols-12 gap-8 items-center">
+            <div className="lg:col-span-7">
+              <p className="font-mono-tech text-[10px] tracking-[0.35em] text-cyan-300/85 uppercase inline-flex items-center gap-2">
+                <Sparkles size={13} /> NFR Online • Live
+              </p>
+              <h2 className="mt-3 font-display text-3xl sm:text-4xl lg:text-5xl font-800 text-white leading-[1.02]">
+                The NFR Player,<br /><span className="liquid-text">now on the web.</span>
+              </h2>
+              <p className="mt-4 max-w-xl text-white/60 leading-relaxed">
+                Stream the online catalogue, read the NFR Wire, watch shorts and sign in with the same
+                account you use in the app — all powered by NFR Troup's Supabase project.
+              </p>
+              <div className="mt-5 flex flex-wrap gap-2">
+                {[
+                  { icon: <Disc3 size={13} />, label: `${onlineMusic.data.length} tracks` },
+                  { icon: <Newspaper size={13} />, label: `${onlineNews.data.length} stories` },
+                  { icon: <Clapperboard size={13} />, label: `${onlineShorts.data.length} shorts` },
+                ].map((s) => (
+                  <span key={s.label} className="inline-flex items-center gap-1.5 rounded-full border border-white/10 bg-black/25 px-3 py-1.5 text-[10px] font-bold uppercase tracking-[0.14em] text-white/65">
+                    <span className="text-amber-300">{s.icon}</span> {s.label}
+                  </span>
+                ))}
+              </div>
+              <div className="mt-6 flex flex-wrap gap-3">
+                <Link to="/online" className="glass-btn glass-btn-amber"><Play size={14} className="fill-current" /> Open NFR Online</Link>
+                <Link to="/account" className="glass-btn"><UserRound size={14} /> {`Sign in / up`}</Link>
+              </div>
+            </div>
+            <div className="lg:col-span-5 flex items-center justify-center min-h-[260px]">
+              <Vinyl3D size={240} className="animate-float-slow" />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -185,7 +230,7 @@ export default function Home() {
         </div>
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
           {content.latestUpdates.slice(0, 3).map((u, i) => (
-            <a key={u.id} href={u.linkUrl || '#'} target="_blank" rel="noreferrer" data-reveal className="group glass-panel glass-panel-hover rounded-2xl overflow-hidden flex flex-col" style={{ transitionDelay: `${i * 90}ms` }}>
+            <a key={u.id} href={u.linkUrl || '#'} target="_blank" rel="noreferrer" data-reveal className="group glass glass-strong rounded-2xl overflow-hidden flex flex-col" style={{ transitionDelay: `${i * 90}ms` }}>
               {u.imageUrl && (
                 <div className="relative aspect-[16/10] overflow-hidden">
                   <img src={u.imageUrl} alt={u.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
@@ -230,7 +275,7 @@ export default function Home() {
             </Link>
           </div>
           <div className="lg:col-span-7">
-            <div className="glass-panel rounded-3xl p-4 sm:p-6" data-reveal>
+            <div className="glass glass-strong rounded-3xl p-4 sm:p-6" data-reveal>
               <div className="flex items-center justify-between mb-4">
                 <p className="font-mono-tech text-[10px] tracking-[0.3em] text-white/45 uppercase">Top Tracks</p>
                 <Music2 size={16} className="text-amber-400" />
@@ -272,7 +317,7 @@ export default function Home() {
         </div>
         <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {latestVideos.map((v, i) => (
-            <a key={v.id} href={v.url} target="_blank" rel="noreferrer" data-reveal className="group glass-panel glass-panel-hover rounded-2xl overflow-hidden" style={{ transitionDelay: `${i * 70}ms` }}>
+            <a key={v.id} href={v.url} target="_blank" rel="noreferrer" data-reveal className="group glass glass-strong rounded-2xl overflow-hidden" style={{ transitionDelay: `${i * 70}ms` }}>
               <div className="relative aspect-video overflow-hidden">
                 <img src={v.thumbnailUrl} alt={v.title} className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-105" />
                 <div className="absolute inset-0 bg-black/25 group-hover:bg-black/10 transition-colors" />
@@ -294,7 +339,7 @@ export default function Home() {
 
       {/* BIO TEASER */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
-        <div className="glass-panel rounded-3xl overflow-hidden" data-reveal>
+        <div className="glass glass-strong rounded-3xl overflow-hidden" data-reveal>
           <div className="grid lg:grid-cols-2">
             <div className="relative min-h-[340px]">
               <img src={p.bannerImage} alt={p.artistName} className="absolute inset-0 h-full w-full object-cover" />
@@ -337,7 +382,7 @@ export default function Home() {
         </div>
         <div className="grid gap-5 sm:grid-cols-2 xl:grid-cols-4">
           {content.labelRoster.map((m, i) => (
-            <div key={m.id} data-reveal className="glass-panel glass-panel-hover rounded-2xl p-5" style={{ transitionDelay: `${i * 80}ms` }}>
+            <div key={m.id} data-reveal className="glass glass-strong rounded-2xl p-5" style={{ transitionDelay: `${i * 80}ms` }}>
               <div className="flex items-center gap-4">
                 <img src={m.avatarUrl || p.secondaryPortrait} alt={m.name} className="h-14 w-14 rounded-2xl object-cover border border-white/10" />
                 <div className="min-w-0">
@@ -354,7 +399,7 @@ export default function Home() {
 
       {/* TECH TEASER */}
       <section className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-10 sm:py-16">
-        <div className="glass-panel rounded-3xl p-7 sm:p-10 relative overflow-hidden" data-reveal>
+        <div className="glass glass-strong rounded-3xl p-7 sm:p-10 relative overflow-hidden" data-reveal>
           <div className="absolute -right-16 -top-16 h-64 w-64 rounded-full bg-cyan-400/10 blur-3xl" />
           <div className="absolute -left-10 -bottom-16 h-56 w-56 rounded-full bg-amber-400/10 blur-3xl" />
           <div className="relative grid lg:grid-cols-2 gap-8 items-center">

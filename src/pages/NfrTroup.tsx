@@ -22,7 +22,7 @@ export default function NfrTroup() {
       <section className="mx-auto max-w-6xl px-5 py-12 sm:px-8 sm:py-16">
         <div className="grid gap-6 lg:grid-cols-[1.15fr_0.85fr]">
           <Reveal>
-            <div className="glass-panel rounded-3xl p-6 sm:p-8">
+            <div className="glass glass-strong rounded-3xl p-6 sm:p-8">
               <Eyebrow>The label</Eyebrow>
               <h2 className="font-display mt-3 text-2xl font-extrabold leading-tight text-[#f8f5ef] sm:text-3xl">
                 Masters, management and the whole machine — in-house.
@@ -51,7 +51,7 @@ export default function NfrTroup() {
           </Reveal>
 
           <Reveal delay={100}>
-            <div className="glass-panel flex h-full flex-col rounded-3xl p-6 sm:p-8">
+            <div className="glass glass-strong flex h-full flex-col rounded-3xl p-6 sm:p-8">
               <Eyebrow>Contact</Eyebrow>
               <p className="mt-3 text-sm leading-relaxed text-[#a1a1b2]">
                 Bookings, features, press and acting inquiries go straight to management.

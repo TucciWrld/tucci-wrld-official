@@ -6,3 +6,6 @@ dist/
 .env.*
 !.env.example
 /tmp/
+
+# local archive + build cache
+nfr-player*.zip

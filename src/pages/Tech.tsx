@@ -80,7 +80,7 @@ export default function Tech() {
               target="_blank"
               rel="noreferrer"
               data-reveal
-              className="group glass-panel glass-panel-hover rounded-2xl p-5 flex flex-col"
+              className="group glass glass-strong rounded-2xl p-5 flex flex-col"
               style={{ transitionDelay: `${i * 50}ms` }}
             >
               <div className="flex items-start justify-between gap-3">
@@ -102,7 +102,7 @@ export default function Tech() {
           ))}
         </div>
 
-        <div data-reveal className="mt-10 glass-panel rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+        <div data-reveal className="mt-10 glass glass-strong rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
           <div>
             <h3 className="font-display text-2xl font-800 text-white">See more on GitHub</h3>
             <p className="mt-2 text-white/60 text-sm leading-relaxed max-w-xl">Explore all repositories, experiments and builds by Tucci Wrld (Tucci Cyber Nation).</p>

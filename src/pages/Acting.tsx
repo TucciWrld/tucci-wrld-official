@@ -38,7 +38,7 @@ export default function Acting() {
             </div>
           </div>
           <div className="lg:col-span-5" data-reveal>
-            <div className="glass-panel rounded-3xl p-6">
+            <div className="glass glass-strong rounded-3xl p-6">
               <div className="flex items-center gap-3 mb-4">
                 <div className="h-12 w-12 rounded-2xl bg-amber-400/10 border border-amber-400/20 flex items-center justify-center text-amber-400">
                   <Film size={22} />
@@ -68,7 +68,7 @@ export default function Acting() {
         </div>
         <div className="grid gap-6 lg:grid-cols-3">
           {content.acting.map((project, i) => (
-            <div key={project.id} data-reveal className="glass-panel glass-panel-hover rounded-2xl overflow-hidden flex flex-col" style={{ transitionDelay: `${i * 80}ms` }}>
+            <div key={project.id} data-reveal className="glass glass-strong rounded-2xl overflow-hidden flex flex-col" style={{ transitionDelay: `${i * 80}ms` }}>
               <div className="relative aspect-[4/5] overflow-hidden">
                 <img src={project.posterUrl} alt={project.title} className="h-full w-full object-cover transition-transform duration-700 hover:scale-105" />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0d0e14] via-[#0d0e14]/20 to-transparent" />
@@ -93,7 +93,7 @@ export default function Acting() {
           ))}
         </div>
 
-        <div data-reveal className="mt-10 glass-panel rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
+        <div data-reveal className="mt-10 glass glass-strong rounded-2xl p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-5">
           <div>
             <h3 className="font-display text-2xl font-800 text-white">Want Tucci Wrld in your film?</h3>
             <p className="mt-2 text-white/60 text-sm leading-relaxed max-w-xl">For casting, acting roles, music film collaborations and appearances — reach the NFR Troup © management team.</p>

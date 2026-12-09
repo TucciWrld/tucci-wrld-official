@@ -2,16 +2,37 @@ import { useMemo, useState } from 'react';
 import { X, ChevronLeft, ChevronRight, Camera } from 'lucide-react';
 import { useContent } from '../context/ContentContext';
 import { useReveal } from '../hooks/useReveal';
+import { nfrStudioImages } from '../data/nfrMedia';
 
 export default function Gallery() {
   const { content } = useContent();
   const p = content.profile;
   useReveal();
-  const categories = useMemo(() => ['All', ...Array.from(new Set(content.photos.map((p) => p.category)))], [content.photos]);
+  const allPhotos = useMemo(
+    () =>
+      [
+        ...content.photos,
+        ...nfrStudioImages.map((img) => ({
+          id: `nfr-${img.id}`,
+          title: img.title,
+          caption: img.caption,
+          url: img.url,
+          category: img.category,
+          date: '2027',
+        })),
+      ] as unknown as typeof content.photos,
+    [content.photos],
+  );
+  const categories = useMemo(() => ['All', ...Array.from(new Set(allPhotos.map((p) => p.category)))], [allPhotos]);
   const [active, setActive] = useState('All');
   const [lightbox, setLightbox] = useState<number | null>(null);
+  const [limit, setLimit] = useState(30);
 
-  const filtered = useMemo(() => (active === 'All' ? content.photos : content.photos.filter((ph) => ph.category === active)), [active, content.photos]);
+  const filtered = useMemo(
+    () => (active === 'All' ? allPhotos : allPhotos.filter((ph) => ph.category === active)),
+    [active, allPhotos],
+  );
+  const visible = filtered.slice(0, limit);
 
   const open = (idx: number) => setLightbox(idx);
   const close = () => setLightbox(null);
@@ -39,7 +60,7 @@ export default function Gallery() {
           {categories.map((c) => (
             <button
               key={c}
-              onClick={() => setActive(c)}
+              onClick={() => { setActive(c); setLimit(30); }}
               className={`rounded-full px-4 py-2 text-[11px] font-bold tracking-[0.12em] uppercase transition-all border ${active === c ? 'bg-amber-400 text-black border-amber-400' : 'bg-white/[0.03] text-white/70 border-white/10 hover:border-white/25 hover:text-white'}`}
             >
               {c}
@@ -48,7 +69,7 @@ export default function Gallery() {
         </div>
 
         <div className="mt-8 columns-1 sm:columns-2 lg:columns-3 gap-5 [column-fill:_balance]">
-          {filtered.map((photo, i) => (
+          {visible.map((photo, i) => (
             <button
               key={photo.id}
               data-reveal
@@ -71,6 +92,18 @@ export default function Gallery() {
             </button>
           ))}
         </div>
+
+        {filtered.length > visible.length && (
+          <div className="mt-4 flex justify-center">
+            <button onClick={() => setLimit((n) => n + 30)} className="glass-btn">
+              Show more ({filtered.length - visible.length} left)
+            </button>
+          </div>
+        )}
+
+        <p className="mt-8 text-center text-xs text-white/35">
+          {allPhotos.length} images — portraits, covers and the NFR Studio AI artwork archive. Tucci Wrld© 2027.
+        </p>
       </section>
 
       {/* Lightbox */}
